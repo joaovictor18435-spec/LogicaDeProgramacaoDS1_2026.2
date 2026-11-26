@@ -10,3 +10,9 @@ ENUNCIADO:
 """
 
 # TODO: Desenvolva o algoritmo abaixo:
+diretor = ["Ryan Mesquita Damasceno"]
+for i in range(2):
+    adicionar = str(input("digite o nome do novo diretor: "))
+    diretor.append(adicionar)
+print("_____monitores adicionados_____")
+print(diretor)

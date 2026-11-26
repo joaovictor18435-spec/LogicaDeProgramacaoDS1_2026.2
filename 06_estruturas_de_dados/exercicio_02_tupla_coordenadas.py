@@ -9,3 +9,8 @@ exibindo uma mensagem explicativa sobre imutabilidade.
 """
 
 # TODO: Desenvolva o algoritmo abaixo:
+cidade = ["Tianguá", "São Benedito"]
+try:
+    cidade[1] = "nova cidade"  # tryp: ignore
+except TypeError:
+    print("Error: uplas são imutaveis e não podem ser alteradas.")
